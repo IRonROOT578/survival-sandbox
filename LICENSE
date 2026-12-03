@@ -1,0 +1,23 @@
+Survival Sandbox
+Copyright (c) 2026 IRonROOT578 (https://github.com/IRonROOT578)
+
+This work (the game, its data files and its documentation) is licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License
+(CC BY-NC-SA 4.0).
+
+Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+
+In short, you may:
+  - Share: copy and redistribute the game in any medium or format.
+  - Adapt: modify it and build upon it (for example, edit the files in the "data" folder).
+
+As long as you:
+  - Give credit: name the author "IRonROOT578 (GitHub)", link to the license,
+    and say whether you made changes.
+  - Do not use it commercially: no selling it and no paid distribution.
+  - Share alike: if you distribute a modified version, use this same license.
+
+This summary is not a substitute for the license; the full text above applies.
+
+Third-party components bundled with the game (the Godot Engine and the .NET runtime)
+keep their own licenses. See THIRD_PARTY_NOTICES.txt.
