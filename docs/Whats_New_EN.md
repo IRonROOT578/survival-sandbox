@@ -1,6 +1,10 @@
 # What's New — Survival Sandbox
 
-## v2026.12.03 (2026-12-03-1)
+## v2026.12.03 (2026-12-03-2)
+- **Reliability & UI Polish**:
+  - **Crash-safe Atomic Saves + `.bak` Auto-Recovery**: Manual saves (`F5`), daily autosaves, and user preferences (`prefs.json`) now write to `.tmp` before replacing the target file and keep a `.bak` backup; if a primary save is ever corrupted, loading automatically falls back to `.bak`.
+  - **QuickDock Right-Edge Fix**: Anchored the 7-button bottom-right QuickDock cleanly to the bottom-right corner so all buttons (`Bag`, `Craft`, `Build`, `Ally`, `Map`, `Room`, `Menu`) remain fully visible at `1280 × 720` and higher resolutions.
+  - **World-Switch State Reset & Typography**: Cleared pending UI action queues when switching worlds; fixed English/Korean spacing in Main Menu race label.
 - **Default Language & Portable Release**:
   - Game now launches in **English** by default and persists your chosen language (`English` / `繁體中文` / `한국어`) across sessions.
   - Published standalone Windows 64-bit portable package (`Survival_Sandbox_Windows_x64.zip`) under **CC BY-NC-SA 4.0** by **IRonROOT578**, with multilingual guides (`EN` / `繁體中文` / `한국어`).
