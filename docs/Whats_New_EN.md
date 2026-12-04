@@ -1,5 +1,16 @@
 # What's New — Survival Sandbox
 
+## v2026.12.05 (2026-12-05-2)
+- **Vampire Module (Optional, Off by Default in Main Menu → New World)**:
+  - **Infection & Robot Immunity**: Wild Vampires (`wild_vampire`) hunt on the surface at night when the module is enabled, inflicting `+20` infection on bite (Robots are immune). Infection decays below `60`; at `60+` you become **Infected** (normal appearance, night vision `+4 m`, night speed `×1.10`, sunlight capped at 50% Torso HP, ignored by Wild Vampires).
+  - **Two-Stage Transformation**: Near-death (`0` Torso HP) while Infected has an `8%` (`60–99`) or `20%` (`100`) chance to trigger **Stage 1 (Weakened)**: survive 2 days and consume 3 blood (Blood Bags or large organic kills) to complete **Stage 2 (Full Vampire, permanent)** — or revert to Infected (`80`) on timeout.
+  - **Full Vampire & Weaknesses**: Unreduced night/cave vision, `+0.35` arm strength, `+15%` carry cap, `+0.6/s` torso regen, `-5 to 35 °C` comfort, blood-only sustenance; vulnerable to **Sunlight (`-1.2/s`)**, **Fire (`×2.5`)**, **Silver weapons (`×2.0`)**, and **Garlic within 5 m (`×0.85` melee, `-20` mood)**.
+  - **Module Items & Recipes**: Blood Bag, Garlic Decoction (`-30` infection; burns full Vampires), Silver-Salt Syringe (`-55` infection), Silver-Inlaid Edge (`melee` attachment slot), and Silver Rounds.
+- **UI & Controls**:
+  - **Main Menu 720p Clipping Fix**: Compacted layout with paired button rows and scroll container so the entire Main Menu — including the bottom `Esc` hint — fits cleanly inside `1280 × 720` with zero clipped text.
+  - **Controls & UI Overhaul (2026-12-05-1)**: Rebindable primary/secondary keys (keyboard + mouse), UI profile JSON export/import, draggable panel scaling (`80–150%`), HUD Detail presets (`Full / Compact / Minimal / Custom`), and Death Bag minimap & HUD markers.
+- **Save Compatibility**: Fully compatible with existing `SSAVE1` saves.
+
 ## v2026.12.03 (2026-12-03-2)
 - **Reliability & UI Polish**:
   - **Crash-safe Atomic Saves + `.bak` Auto-Recovery**: Manual saves (`F5`), daily autosaves, and user preferences (`prefs.json`) now write to `.tmp` before replacing the target file and keep a `.bak` backup; if a primary save is ever corrupted, loading automatically falls back to `.bak`.

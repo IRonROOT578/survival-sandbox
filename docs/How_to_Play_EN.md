@@ -72,5 +72,12 @@ Choose before starting a new world:
 
 ---
 
-## 7. License
+## 7. Vampire Module (Optional)
+Enable **Vampire Mod (new world)** in the Main Menu before starting a New World (off by default).
+- **Infection & Robot Immunity**: Wild Vampires hunt on the surface at night and inflict `+20` infection on bite (Robots are immune). Infection decays below `60`; at `60+` you become **Infected** (normal appearance, night vision `+4 m`, night speed `×1.10`, sunlight capped at 50% Torso HP, ignored by Wild Vampires). Cure with **Garlic Decoction** (`-30`) or **Silver-Salt Syringe** (`-55`).
+- **Two-Stage Transformation**: Near-death while Infected has an `8%` (`60–99`) or `20%` (`100`) chance to trigger **Stage 1 (Weakened)** — consume 3 blood (Blood Bags or large organic kills) within 2 days to become a permanent **Full Vampire** (unreduced night vision, `+0.35` arm strength, `+15%` carry cap, `+0.6/s` regen, blood-only; weak to Sunlight `-1.2/s`, Fire `×2.5`, Silver weapons `×2.0`, and Garlic within 5 m).
+
+---
+
+## 8. License
 Created by **IRonROOT578 (GitHub)** and licensed under **CC BY-NC-SA 4.0** (non-commercial, modifications allowed, share alike, credit the author).
